@@ -1,0 +1,873 @@
+{
+  "metadata": {
+    "demonstracao": true,
+    "fonte": "ProspectHub · dados fictícios de demonstração",
+    "data_pesquisa": "2026-12-02"
+  },
+  "empresas": [
+    {
+      "id": "exemplo-001",
+      "nome": "Studio Aurora",
+      "segmento": "Design e arquitetura",
+      "cidade": "Gravataí",
+      "estado": "RS",
+      "situacao_empresa": "ativa",
+      "site": "https://exemplo-001.example.com/",
+      "status_site": "disponivel",
+      "data_pesquisa": "2026-12-02",
+      "problemas": [
+        {
+          "tipo": "layout_desatualizado",
+          "descricao": "Observação de demonstração: layout desatualizado.",
+          "gravidade": "alta",
+          "data_verificacao": "2026-12-02"
+        }
+      ],
+      "oportunidades": [
+        {
+          "servico": "Melhoria da presença digital",
+          "descricao": "Escopo ilustrativo para explorar a oportunidade."
+        }
+      ],
+      "comercial": {
+        "prioridade": "Alta",
+        "ticket_estimado": 4200,
+        "urgencia": 80,
+        "facilidade": 80
+      },
+      "analise_tecnica": {
+        "performance": 45,
+        "responsivo": false,
+        "tecnologias": [
+          "WordPress"
+        ]
+      },
+      "exemplo_pipeline": {
+        "stage": "Em negociação",
+        "validation": "Validada",
+        "firstContact": "2026-12-01",
+        "followUp": "2026-12-03"
+      }
+    },
+    {
+      "id": "exemplo-002",
+      "nome": "Clínica Vitta",
+      "segmento": "Saúde e bem-estar",
+      "cidade": "Taquara",
+      "estado": "RS",
+      "situacao_empresa": "ativa",
+      "site": "https://exemplo-002.example.com/",
+      "status_site": "disponivel",
+      "data_pesquisa": "2026-12-02",
+      "problemas": [
+        {
+          "tipo": "problemas_seo",
+          "descricao": "Observação de demonstração: problemas seo.",
+          "gravidade": "alta",
+          "data_verificacao": "2026-12-02"
+        }
+      ],
+      "oportunidades": [
+        {
+          "servico": "Melhoria da presença digital",
+          "descricao": "Escopo ilustrativo para explorar a oportunidade."
+        }
+      ],
+      "comercial": {
+        "prioridade": "Alta",
+        "ticket_estimado": 3500,
+        "urgencia": 80,
+        "facilidade": 60
+      },
+      "exemplo_pipeline": {
+        "stage": "Proposta enviada",
+        "validation": "Validada",
+        "proposal": 3500,
+        "firstContact": "2026-12-01"
+      }
+    },
+    {
+      "id": "exemplo-003",
+      "nome": "Norte Engenharia",
+      "segmento": "Construção civil",
+      "cidade": "São Leopoldo",
+      "estado": "RS",
+      "situacao_empresa": "ativa",
+      "data_pesquisa": "2026-12-02",
+      "problemas": [
+        {
+          "tipo": "empresa_sem_site",
+          "descricao": "Observação de demonstração: empresa sem site.",
+          "gravidade": "alta",
+          "data_verificacao": "2026-12-02"
+        }
+      ],
+      "oportunidades": [
+        {
+          "servico": "Novo site institucional",
+          "descricao": "Escopo ilustrativo para explorar a oportunidade."
+        }
+      ],
+      "comercial": {
+        "prioridade": "Crítica",
+        "ticket_estimado": 6200,
+        "urgencia": 80,
+        "facilidade": 80
+      },
+      "exemplo_pipeline": {
+        "stage": "Pronto para contato",
+        "validation": "Validada"
+      }
+    },
+    {
+      "id": "exemplo-004",
+      "nome": "Casa Nativa",
+      "segmento": "Varejo",
+      "cidade": "Novo Hamburgo",
+      "estado": "RS",
+      "situacao_empresa": "ativa",
+      "site": "https://exemplo-004.example.com/",
+      "status_site": "disponivel",
+      "data_pesquisa": "2026-12-01",
+      "problemas": [
+        {
+          "tipo": "site_nao_responsivo",
+          "descricao": "Observação de demonstração: site nao responsivo.",
+          "gravidade": "alta",
+          "data_verificacao": "2026-12-01"
+        }
+      ],
+      "oportunidades": [
+        {
+          "servico": "Melhoria da presença digital",
+          "descricao": "Escopo ilustrativo para explorar a oportunidade."
+        }
+      ],
+      "comercial": {
+        "prioridade": "Média",
+        "ticket_estimado": 2800,
+        "urgencia": 80,
+        "facilidade": 60
+      },
+      "exemplo_pipeline": {
+        "stage": "Contato realizado",
+        "validation": "Validada",
+        "firstContact": "2026-12-01"
+      }
+    },
+    {
+      "id": "exemplo-005",
+      "nome": "Mercado Vereda",
+      "segmento": "Varejo",
+      "cidade": "Gravataí",
+      "estado": "RS",
+      "situacao_empresa": "nao_verificada",
+      "site": "https://exemplo-005.example.com/",
+      "status_site": "disponivel",
+      "data_pesquisa": "2026-12-01",
+      "problemas": [
+        {
+          "tipo": "loja_virtual_com_erros",
+          "descricao": "Observação de demonstração: loja virtual com erros.",
+          "gravidade": "media",
+          "data_verificacao": "2026-12-01"
+        }
+      ],
+      "oportunidades": [
+        {
+          "servico": "Melhoria da presença digital",
+          "descricao": "Escopo ilustrativo para explorar a oportunidade."
+        }
+      ],
+      "comercial": {
+        "prioridade": "Alta",
+        "ticket_estimado": 4800,
+        "urgencia": 65,
+        "facilidade": 80
+      },
+      "analise_tecnica": {
+        "performance": 49,
+        "responsivo": false,
+        "tecnologias": [
+          "WordPress"
+        ]
+      },
+      "exemplo_pipeline": {
+        "stage": "Aguardando validação",
+        "validation": "Pendente"
+      }
+    },
+    {
+      "id": "exemplo-006",
+      "nome": "Órbita Sistemas",
+      "segmento": "Tecnologia",
+      "cidade": "Sapiranga",
+      "estado": "RS",
+      "situacao_empresa": "ativa",
+      "site": "https://exemplo-006.example.com/",
+      "status_site": "disponivel",
+      "data_pesquisa": "2026-11-30",
+      "problemas": [
+        {
+          "tipo": "ausencia_integracao",
+          "descricao": "Observação de demonstração: ausencia integracao.",
+          "gravidade": "media",
+          "data_verificacao": "2026-11-30"
+        }
+      ],
+      "oportunidades": [
+        {
+          "servico": "Melhoria da presença digital",
+          "descricao": "Escopo ilustrativo para explorar a oportunidade."
+        }
+      ],
+      "comercial": {
+        "prioridade": "Crítica",
+        "ticket_estimado": 7200,
+        "urgencia": 45,
+        "facilidade": 60
+      },
+      "exemplo_pipeline": {
+        "stage": "Identificado",
+        "validation": "Pendente"
+      }
+    },
+    {
+      "id": "exemplo-007",
+      "nome": "Ateliê Horizonte",
+      "segmento": "Design e arquitetura",
+      "cidade": "Campo Bom",
+      "estado": "RS",
+      "situacao_empresa": "ativa",
+      "data_pesquisa": "2026-11-30",
+      "problemas": [
+        {
+          "tipo": "performance_ruim",
+          "descricao": "Observação de demonstração: performance ruim.",
+          "gravidade": "baixa",
+          "data_verificacao": "2026-11-30"
+        }
+      ],
+      "oportunidades": [
+        {
+          "servico": "Novo site institucional",
+          "descricao": "Escopo ilustrativo para explorar a oportunidade."
+        }
+      ],
+      "comercial": {
+        "prioridade": "Média",
+        "urgencia": 45,
+        "facilidade": 80
+      },
+      "exemplo_pipeline": {
+        "stage": "Fechado",
+        "validation": "Validada",
+        "closed": 4200,
+        "received": 3200
+      }
+    },
+    {
+      "id": "exemplo-008",
+      "nome": "Estação Café",
+      "segmento": "Alimentação",
+      "cidade": "Parobé",
+      "estado": "RS",
+      "situacao_empresa": "ativa",
+      "site": "https://exemplo-008.example.com/",
+      "status_site": "disponivel",
+      "data_pesquisa": "2026-11-30",
+      "problemas": [
+        {
+          "tipo": "empresa_sem_site",
+          "descricao": "Observação de demonstração: empresa sem site.",
+          "gravidade": "media",
+          "data_verificacao": "2026-11-30"
+        }
+      ],
+      "oportunidades": [
+        {
+          "servico": "Melhoria da presença digital",
+          "descricao": "Escopo ilustrativo para explorar a oportunidade."
+        }
+      ],
+      "comercial": {
+        "prioridade": "Baixa",
+        "urgencia": 45,
+        "facilidade": 60
+      },
+      "exemplo_pipeline": {
+        "stage": "Fechado",
+        "validation": "Validada",
+        "closed": 2600,
+        "received": 1500
+      }
+    },
+    {
+      "id": "exemplo-009",
+      "nome": "Linha Verde",
+      "segmento": "Construção civil",
+      "cidade": "Gravataí",
+      "estado": "RS",
+      "situacao_empresa": "ativa",
+      "site": "https://exemplo-009.example.com/",
+      "status_site": "disponivel",
+      "data_pesquisa": "2026-11-29",
+      "problemas": [
+        {
+          "tipo": "links_quebrados",
+          "descricao": "Observação de demonstração: links quebrados.",
+          "gravidade": "media",
+          "data_verificacao": "2026-11-29"
+        }
+      ],
+      "oportunidades": [
+        {
+          "servico": "Melhoria da presença digital",
+          "descricao": "Escopo ilustrativo para explorar a oportunidade."
+        }
+      ],
+      "comercial": {
+        "prioridade": "Média",
+        "urgencia": 65,
+        "facilidade": 80
+      },
+      "analise_tecnica": {
+        "performance": 53,
+        "responsivo": false,
+        "tecnologias": [
+          "WordPress"
+        ]
+      },
+      "exemplo_pipeline": {
+        "stage": "Aguardando resposta",
+        "validation": "Validada",
+        "firstContact": "2026-12-01"
+      }
+    },
+    {
+      "id": "exemplo-010",
+      "nome": "Ponto Solar",
+      "segmento": "Serviços",
+      "cidade": "Taquara",
+      "estado": "RS",
+      "situacao_empresa": "nao_verificada",
+      "site": "https://exemplo-010.example.com/",
+      "status_site": "indisponivel",
+      "data_pesquisa": "2026-11-29",
+      "problemas": [
+        {
+          "tipo": "site_indisponivel",
+          "descricao": "Observação de demonstração: site indisponivel.",
+          "gravidade": "baixa",
+          "data_verificacao": "2026-11-29"
+        }
+      ],
+      "oportunidades": [
+        {
+          "servico": "Melhoria da presença digital",
+          "descricao": "Escopo ilustrativo para explorar a oportunidade."
+        }
+      ],
+      "comercial": {
+        "prioridade": "Alta",
+        "ticket_estimado": 2300,
+        "urgencia": 45,
+        "facilidade": 60
+      },
+      "exemplo_pipeline": {
+        "stage": "Validado",
+        "validation": "Validada"
+      }
+    },
+    {
+      "id": "exemplo-011",
+      "nome": "Vértice Odonto",
+      "segmento": "Saúde e bem-estar",
+      "cidade": "Novo Hamburgo",
+      "estado": "RS",
+      "situacao_empresa": "ativa",
+      "data_pesquisa": "2026-11-29",
+      "problemas": [
+        {
+          "tipo": "problemas_seo",
+          "descricao": "Observação de demonstração: problemas seo.",
+          "gravidade": "media",
+          "data_verificacao": "2026-11-29"
+        }
+      ],
+      "oportunidades": [
+        {
+          "servico": "Novo site institucional",
+          "descricao": "Escopo ilustrativo para explorar a oportunidade."
+        }
+      ],
+      "comercial": {
+        "prioridade": "Baixa",
+        "urgencia": 45,
+        "facilidade": 80
+      },
+      "exemplo_pipeline": {
+        "stage": "Identificado",
+        "validation": "Pendente"
+      }
+    },
+    {
+      "id": "exemplo-012",
+      "nome": "Armazém Pampa",
+      "segmento": "Varejo",
+      "cidade": "São Leopoldo",
+      "estado": "RS",
+      "situacao_empresa": "inativa",
+      "site": "https://exemplo-012.example.com/",
+      "status_site": "disponivel",
+      "data_pesquisa": "2026-11-29",
+      "problemas": [
+        {
+          "tipo": "excesso_requisicoes",
+          "descricao": "Observação de demonstração: excesso requisicoes.",
+          "gravidade": "media",
+          "data_verificacao": "2026-11-29"
+        }
+      ],
+      "oportunidades": [
+        {
+          "servico": "Melhoria da presença digital",
+          "descricao": "Escopo ilustrativo para explorar a oportunidade."
+        }
+      ],
+      "comercial": {
+        "prioridade": "Baixa",
+        "urgencia": 45,
+        "facilidade": 60
+      },
+      "exemplo_pipeline": {
+        "stage": "Descartado",
+        "validation": "Descartada"
+      }
+    },
+    {
+      "id": "exemplo-013",
+      "nome": "Forma & Espaço",
+      "segmento": "Design e arquitetura",
+      "cidade": "Gravataí",
+      "estado": "RS",
+      "situacao_empresa": "ativa",
+      "site": "https://exemplo-013.example.com/",
+      "status_site": "disponivel",
+      "data_pesquisa": "2026-11-28",
+      "problemas": [
+        {
+          "tipo": "problemas_acessibilidade",
+          "descricao": "Observação de demonstração: problemas acessibilidade.",
+          "gravidade": "baixa",
+          "data_verificacao": "2026-11-28"
+        }
+      ],
+      "oportunidades": [
+        {
+          "servico": "Melhoria da presença digital",
+          "descricao": "Escopo ilustrativo para explorar a oportunidade."
+        }
+      ],
+      "comercial": {
+        "prioridade": "Média",
+        "urgencia": 65,
+        "facilidade": 80
+      },
+      "analise_tecnica": {
+        "performance": 57,
+        "responsivo": false,
+        "tecnologias": [
+          "WordPress"
+        ]
+      },
+      "exemplo_pipeline": {
+        "stage": "Aguardando validação",
+        "validation": "Pendente"
+      }
+    },
+    {
+      "id": "exemplo-014",
+      "nome": "Botânica Flor",
+      "segmento": "Varejo",
+      "cidade": "Sapiranga",
+      "estado": "RS",
+      "situacao_empresa": "ativa",
+      "site": "https://exemplo-014.example.com/",
+      "status_site": "disponivel",
+      "data_pesquisa": "2026-11-28",
+      "problemas": [
+        {
+          "tipo": "site_nao_responsivo",
+          "descricao": "Observação de demonstração: site nao responsivo.",
+          "gravidade": "media",
+          "data_verificacao": "2026-11-28"
+        }
+      ],
+      "oportunidades": [
+        {
+          "servico": "Melhoria da presença digital",
+          "descricao": "Escopo ilustrativo para explorar a oportunidade."
+        }
+      ],
+      "comercial": {
+        "prioridade": "Baixa",
+        "urgencia": 45,
+        "facilidade": 60
+      },
+      "exemplo_pipeline": {
+        "stage": "Perdido",
+        "validation": "Pendente"
+      }
+    },
+    {
+      "id": "exemplo-015",
+      "nome": "Raiz Urbana",
+      "segmento": "Construção civil",
+      "cidade": "Campo Bom",
+      "estado": "RS",
+      "situacao_empresa": "nao_verificada",
+      "data_pesquisa": "2026-11-27",
+      "problemas": [
+        {
+          "tipo": "processos_manuais",
+          "descricao": "Observação de demonstração: processos manuais.",
+          "gravidade": "media",
+          "data_verificacao": "2026-11-27"
+        }
+      ],
+      "oportunidades": [
+        {
+          "servico": "Novo site institucional",
+          "descricao": "Escopo ilustrativo para explorar a oportunidade."
+        }
+      ],
+      "comercial": {
+        "prioridade": "Média",
+        "urgencia": 45,
+        "facilidade": 80
+      },
+      "exemplo_pipeline": {
+        "stage": "Identificado",
+        "validation": "Pendente"
+      }
+    },
+    {
+      "id": "exemplo-016",
+      "nome": "Trilha Contábil",
+      "segmento": "Serviços",
+      "cidade": "Parobé",
+      "estado": "RS",
+      "situacao_empresa": "ativa",
+      "site": "https://exemplo-016.example.com/",
+      "status_site": "disponivel",
+      "data_pesquisa": "2026-11-27",
+      "problemas": [
+        {
+          "tipo": "ausencia_automacao",
+          "descricao": "Observação de demonstração: ausencia automacao.",
+          "gravidade": "baixa",
+          "data_verificacao": "2026-11-27"
+        }
+      ],
+      "oportunidades": [
+        {
+          "servico": "Melhoria da presença digital",
+          "descricao": "Escopo ilustrativo para explorar a oportunidade."
+        }
+      ],
+      "comercial": {
+        "prioridade": "Média",
+        "urgencia": 45,
+        "facilidade": 60
+      },
+      "exemplo_pipeline": {
+        "stage": "Aguardando validação",
+        "validation": "Pendente"
+      }
+    },
+    {
+      "id": "exemplo-017",
+      "nome": "Atlas Fitness",
+      "segmento": "Saúde e bem-estar",
+      "cidade": "Gravataí",
+      "estado": "RS",
+      "situacao_empresa": "ativa",
+      "site": "https://exemplo-017.example.com/",
+      "status_site": "disponivel",
+      "data_pesquisa": "2026-11-27",
+      "problemas": [
+        {
+          "tipo": "layout_desatualizado",
+          "descricao": "Observação de demonstração: layout desatualizado.",
+          "gravidade": "media",
+          "data_verificacao": "2026-11-27"
+        }
+      ],
+      "oportunidades": [
+        {
+          "servico": "Melhoria da presença digital",
+          "descricao": "Escopo ilustrativo para explorar a oportunidade."
+        }
+      ],
+      "comercial": {
+        "prioridade": "Média",
+        "urgencia": 65,
+        "facilidade": 80
+      },
+      "analise_tecnica": {
+        "performance": 61,
+        "responsivo": false,
+        "tecnologias": [
+          "WordPress"
+        ]
+      },
+      "exemplo_pipeline": {
+        "stage": "Validado",
+        "validation": "Validada"
+      }
+    },
+    {
+      "id": "exemplo-018",
+      "nome": "Sabor do Vale",
+      "segmento": "Alimentação",
+      "cidade": "Taquara",
+      "estado": "RS",
+      "situacao_empresa": "ativa",
+      "site": "https://exemplo-018.example.com/",
+      "status_site": "disponivel",
+      "data_pesquisa": "2026-11-26",
+      "problemas": [
+        {
+          "tipo": "checkout_com_falhas",
+          "descricao": "Observação de demonstração: checkout com falhas.",
+          "gravidade": "media",
+          "data_verificacao": "2026-11-26"
+        }
+      ],
+      "oportunidades": [
+        {
+          "servico": "Melhoria da presença digital",
+          "descricao": "Escopo ilustrativo para explorar a oportunidade."
+        }
+      ],
+      "comercial": {
+        "prioridade": "Alta",
+        "urgencia": 45,
+        "facilidade": 60
+      },
+      "exemplo_pipeline": {
+        "stage": "Aguardando validação",
+        "validation": "Pendente"
+      }
+    },
+    {
+      "id": "exemplo-019",
+      "nome": "Oficina Dobra",
+      "segmento": "Serviços",
+      "cidade": "São Leopoldo",
+      "estado": "RS",
+      "situacao_empresa": "ativa",
+      "data_pesquisa": "2026-11-26",
+      "problemas": [
+        {
+          "tipo": "falhas_atendimento",
+          "descricao": "Observação de demonstração: falhas atendimento.",
+          "gravidade": "baixa",
+          "data_verificacao": "2026-11-26"
+        }
+      ],
+      "oportunidades": [
+        {
+          "servico": "Novo site institucional",
+          "descricao": "Escopo ilustrativo para explorar a oportunidade."
+        }
+      ],
+      "comercial": {
+        "prioridade": "Baixa",
+        "urgencia": 45,
+        "facilidade": 80
+      },
+      "exemplo_pipeline": {
+        "stage": "Identificado",
+        "validation": "Pendente"
+      }
+    },
+    {
+      "id": "exemplo-020",
+      "nome": "Brisa Turismo",
+      "segmento": "Serviços",
+      "cidade": "Gravataí",
+      "estado": "RS",
+      "situacao_empresa": "nao_verificada",
+      "site": "https://exemplo-020.example.com/",
+      "status_site": "disponivel",
+      "data_pesquisa": "2026-11-25",
+      "problemas": [
+        {
+          "tipo": "problemas_ssl",
+          "descricao": "Observação de demonstração: problemas ssl.",
+          "gravidade": "media",
+          "data_verificacao": "2026-11-25"
+        }
+      ],
+      "oportunidades": [
+        {
+          "servico": "Melhoria da presença digital",
+          "descricao": "Escopo ilustrativo para explorar a oportunidade."
+        }
+      ],
+      "comercial": {
+        "prioridade": "Média",
+        "urgencia": 45,
+        "facilidade": 60
+      },
+      "exemplo_pipeline": {
+        "stage": "Aguardando validação",
+        "validation": "Pendente"
+      }
+    },
+    {
+      "id": "exemplo-021",
+      "nome": "Lumina Lab",
+      "segmento": "Tecnologia",
+      "cidade": "Sapiranga",
+      "estado": "RS",
+      "situacao_empresa": "ativa",
+      "site": "https://exemplo-021.example.com/",
+      "status_site": "disponivel",
+      "data_pesquisa": "2026-11-25",
+      "problemas": [
+        {
+          "tipo": "sistemas_desatualizados",
+          "descricao": "Observação de demonstração: sistemas desatualizados.",
+          "gravidade": "media",
+          "data_verificacao": "2026-11-25"
+        }
+      ],
+      "oportunidades": [
+        {
+          "servico": "Melhoria da presença digital",
+          "descricao": "Escopo ilustrativo para explorar a oportunidade."
+        }
+      ],
+      "comercial": {
+        "prioridade": "Alta",
+        "urgencia": 65,
+        "facilidade": 80
+      },
+      "analise_tecnica": {
+        "performance": 65,
+        "responsivo": false,
+        "tecnologias": [
+          "WordPress"
+        ]
+      },
+      "exemplo_pipeline": {
+        "stage": "Contato realizado",
+        "validation": "Validada",
+        "firstContact": "2026-12-01"
+      }
+    },
+    {
+      "id": "exemplo-022",
+      "nome": "Moinho Sul",
+      "segmento": "Alimentação",
+      "cidade": "Parobé",
+      "estado": "RS",
+      "situacao_empresa": "ativa",
+      "site": "https://exemplo-022.example.com/",
+      "status_site": "disponivel",
+      "data_pesquisa": "2026-11-25",
+      "problemas": [
+        {
+          "tipo": "problemas_seo",
+          "descricao": "Observação de demonstração: problemas seo.",
+          "gravidade": "baixa",
+          "data_verificacao": "2026-11-25"
+        }
+      ],
+      "oportunidades": [
+        {
+          "servico": "Melhoria da presença digital",
+          "descricao": "Escopo ilustrativo para explorar a oportunidade."
+        }
+      ],
+      "comercial": {
+        "prioridade": "Média",
+        "urgencia": 45,
+        "facilidade": 60
+      },
+      "exemplo_pipeline": {
+        "stage": "Aguardando validação",
+        "validation": "Pendente"
+      }
+    },
+    {
+      "id": "exemplo-023",
+      "nome": "Pétala Natural",
+      "segmento": "Saúde e bem-estar",
+      "cidade": "Novo Hamburgo",
+      "estado": "RS",
+      "situacao_empresa": "ativa",
+      "data_pesquisa": "2026-11-24",
+      "problemas": [
+        {
+          "tipo": "performance_ruim",
+          "descricao": "Observação de demonstração: performance ruim.",
+          "gravidade": "media",
+          "data_verificacao": "2026-11-24"
+        }
+      ],
+      "oportunidades": [
+        {
+          "servico": "Novo site institucional",
+          "descricao": "Escopo ilustrativo para explorar a oportunidade."
+        }
+      ],
+      "comercial": {
+        "prioridade": "Baixa",
+        "urgencia": 45,
+        "facilidade": 80
+      },
+      "exemplo_pipeline": {
+        "stage": "Identificado",
+        "validation": "Pendente"
+      }
+    },
+    {
+      "id": "exemplo-024",
+      "nome": "Matriz Obras",
+      "segmento": "Construção civil",
+      "cidade": "Gravataí",
+      "estado": "RS",
+      "situacao_empresa": "ativa",
+      "site": "https://exemplo-024.example.com/",
+      "status_site": "disponivel",
+      "data_pesquisa": "2026-11-23",
+      "problemas": [
+        {
+          "tipo": "oportunidade_landing_page",
+          "descricao": "Observação de demonstração: oportunidade landing page.",
+          "gravidade": "media",
+          "data_verificacao": "2026-11-23"
+        }
+      ],
+      "oportunidades": [
+        {
+          "servico": "Melhoria da presença digital",
+          "descricao": "Escopo ilustrativo para explorar a oportunidade."
+        }
+      ],
+      "comercial": {
+        "prioridade": "Média",
+        "urgencia": 45,
+        "facilidade": 60
+      },
+      "exemplo_pipeline": {
+        "stage": "Identificado",
+        "validation": "Pendente"
+      }
+    }
+  ]
+}
