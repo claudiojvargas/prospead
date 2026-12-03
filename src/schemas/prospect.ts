@@ -1,4 +1,5 @@
 import { z } from 'zod'
+import { outreachSchema } from './outreach'
 
 export const stages = [
   'Identificado',
@@ -118,6 +119,13 @@ export type Validation = (typeof validations)[number]
 
 export const overlaySchema = z.object({
   validation: z.enum(validations).optional(),
+  issueReviews: z
+    .record(
+      z.string(),
+      z.object({ confirmed: z.boolean(), at: z.iso.datetime() }),
+    )
+    .optional(),
+  outreach: outreachSchema.optional(),
   validatedAt: optionalText,
   checks: z.record(z.string(), z.enum(checks)).optional(),
   evidence: z.array(z.string()).optional(),
@@ -182,6 +190,7 @@ export const settingsSchema = z.object({
   weights: weightSchema,
   goal: goalSchema,
   templates: z.record(z.string(), z.string()),
+  senderName: optionalText,
 })
 export const backupSchema = z.object({
   version: z.literal(1),

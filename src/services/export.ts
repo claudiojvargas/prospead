@@ -34,7 +34,7 @@ export function serialize(
       status_site: websiteStatus(company, overlay),
       site: company.website,
       telefone: company.phone,
-      whatsapp: company.whatsapp,
+      whatsapp: overlay.outreach?.whatsapp ?? company.whatsapp,
       email: company.email,
       instagram: company.instagram,
       google_maps: company.maps,
@@ -98,7 +98,7 @@ export function serialize(
       )
       .replace(/[[\]_*~`]/g, '\\$&')
   return (
-    '# ProspectHub\n\n' +
+    '# prospead\n\n' +
     rows
       .map((r) =>
         [

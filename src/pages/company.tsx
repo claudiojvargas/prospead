@@ -1,11 +1,12 @@
 import { useState } from 'react'
-import { Link, useParams } from 'react-router-dom'
+import { Link, useParams, useSearchParams } from 'react-router-dom'
 import {
   ArrowLeft,
   CheckCircle2,
   Clipboard,
   ExternalLink,
   FileJson,
+  MessageSquareText,
   Star,
 } from 'lucide-react'
 import {
@@ -22,6 +23,7 @@ import {
 } from '../components/ui'
 import { ValidationForm } from '../components/validation-form'
 import { SalesForm } from '../components/sales-form'
+import { CompanyContact } from '../components/contacts/company-contact'
 import { useProspects } from '../hooks/use-prospects'
 import { category } from '../config/catalog'
 import { priorities, type Priority } from '../schemas/prospect'
@@ -45,6 +47,7 @@ const tabs = [
   'Análise técnica',
   'Oportunidades comerciais',
   'Validação',
+  'Contato',
   'Histórico',
   'Dados originais',
 ] as const
@@ -65,7 +68,18 @@ export default function CompanyPage() {
   const entry = entries.find(
     (e) => e.company.id === id || e.company.aliases.includes(id ?? ''),
   )
-  const [tab, setTab] = useState<Tab>('Visão geral')
+  const [params, setParams] = useSearchParams()
+  const [previousTab, setPreviousTab] = useState<Tab>('Visão geral')
+  const tab = params.get('aba') === 'contato' ? 'Contato' : previousTab
+  const setTab = (next: Tab) => {
+    setPreviousTab(next)
+    if (next === 'Contato' || params.has('aba')) {
+      const updated = new URLSearchParams(params)
+      if (next === 'Contato') updated.set('aba', 'contato')
+      else updated.delete('aba')
+      setParams(updated, { replace: true })
+    }
+  }
   const [original, setOriginal] = useState(0)
   const [annotation, setAnnotation] = useState('')
   const [feedback, setFeedback] = useState('')
@@ -125,6 +139,9 @@ export default function CompanyPage() {
               setFeedback('')
             }}
           >
+            {t === 'Contato' && (
+              <MessageSquareText size={15} aria-hidden="true" />
+            )}
             {t}
           </button>
         ))}
@@ -147,12 +164,12 @@ export default function CompanyPage() {
                   ['Situação', <Badge>{situationOf(c, o)}</Badge>],
                   ['Contato na empresa', c.contactPerson],
                   ['Telefone', c.phone],
-                  ['WhatsApp', c.whatsapp],
+                  ['WhatsApp', o.outreach?.whatsapp ?? c.whatsapp],
                   ['E-mail', c.email],
                   ['Data da pesquisa', dateLabel(c.researchDate)],
                 ]}
               />
-              <ContactLinks company={c} />
+              <ContactLinks company={c} overlay={o} />
             </div>
           </section>
           <section className="panel">
@@ -348,6 +365,14 @@ export default function CompanyPage() {
             <ValidationForm company={c} overlay={o} />
           </div>
         </section>
+      )}
+      {tab === 'Contato' && (
+        <CompanyContact
+          key={c.id}
+          company={c}
+          overlay={o}
+          onValidation={() => setTab('Validação')}
+        />
       )}
       {tab === 'Histórico' && (
         <section className="panel">

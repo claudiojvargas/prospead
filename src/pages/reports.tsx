@@ -112,7 +112,7 @@ export default function Reports() {
               <ExportButton
                 entries={rows}
                 name={
-                  'prospecthub-' +
+                  'prospead-' +
                   title
                     .toLowerCase()
                     .normalize('NFD')

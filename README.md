@@ -1,4 +1,4 @@
-# ProspectHub
+# prospead
 
 Painel de inteligência comercial para transformar pesquisas de prospecção em oportunidades de sites, sistemas, integrações e automação. A aplicação é estática e salva os dados complementares no navegador.
 
@@ -31,13 +31,23 @@ Publique o diretório `dist/` em um provedor de hospedagem estática. Configure 
 | **Empresas**          | Filtros combináveis, seleção múltipla, ordenação, paginação, colunas configuráveis, favoritos, cards e exportação. Abra o nome de uma empresa para ver análise, oportunidades, validação, histórico e JSON original. |
 | **Validação**         | Checklist manual com três estados, observações e evidências. Campos são salvos enquanto editados. Validar, descartar, enviar para revisão ou salvar o checklist registra uma data.                                   |
 | **Pipeline**          | Arraste cartões para mudar a etapa. Use a tabela ou **Editar** para fazer a mesma mudança por teclado ou toque e para preencher valores, datas de contato e informações comerciais.                                  |
-| **Contatos**          | Listas por etapa, prioridade e follow-up. Edite um modelo, confira a prévia, copie o texto e abra o canal quando houver um contato.                                                                                  |
+| **Contatos**          | Listas por etapa, prioridade e follow-up. **Preparar mensagem** abre a aba Contato da empresa. **Modelos rápidos** reúne os modelos editáveis para os outros canais.                                                 |
 | **Metas financeiras** | Meta inicial de R$ 15.000 em 15 dias. Edite o período e o valor. Registre negócios e recebimentos no pipeline.                                                                                                       |
 | **Relatórios**        | Exportação de subconjuntos em JSON, CSV UTF-8 ou Markdown compatível com Obsidian.                                                                                                                                   |
 | **Fontes de dados**   | Arquivos encontrados, contagens, erros, conteúdo bruto e revisão de possíveis duplicidades.                                                                                                                          |
 | **Configurações**     | Tema, menu, modo de demonstração, pesos do score e backup.                                                                                                                                                           |
 
 `Ctrl+K` ou `⌘+K` abre a busca global. Em **Validação**, use `←` e `→` para navegar, `V` para validar, `D` para descartar ou `R` para marcar para revisão. Os atalhos de validação ficam inativos durante a edição de campos.
+
+## Abordagem comercial por WhatsApp
+
+1. Abra uma empresa e confirme os problemas observados na aba **Validação**, pelo checklist ou pela revisão de um problema específico.
+2. Em **Contato**, escolha o problema e revise o modelo recomendado. A abordagem consultiva é usada quando falta confirmação específica. Você pode escolher outro modelo, editar livremente ou escrever do zero.
+3. Salve ou copie o rascunho. A edição fica associada à empresa. Para usar o WhatsApp, informe um número válido ou confirme explicitamente o telefone existente.
+4. Use **Abrir WhatsApp** e envie a mensagem pelo aplicativo. Depois, use **Confirmar contato realizado** para registrar o contato e, se quiser, a data do próximo follow-up.
+5. No histórico, abra uma interação para revisar ou reutilizar a mensagem, acrescentar observações ou registrar uma resposta.
+
+Rascunhos, números confirmados, validações e interações ficam no LocalStorage e seguem no backup do workspace. A geração dos modelos ocorre no navegador.
 
 ## Adicionar uma pesquisa
 

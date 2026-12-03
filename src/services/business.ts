@@ -9,6 +9,7 @@ import {
   type Settings,
 } from '../schemas/prospect'
 import { safeUrl, slug } from './prospect-loader'
+import { whatsAppLink } from './whatsapp'
 
 export const currency = (value?: number) =>
   value == null
@@ -118,7 +119,7 @@ export function score(c: Company, o: Overlay = {}, weights = defaultWeights) {
       contactCheck === checks[2]
         ? 0
         : contactCheck === checks[1] ||
-            contactLinks(c).some((l) =>
+            contactLinks(c, o).some((l) =>
               ['WhatsApp', 'E-mail', 'Telefone'].includes(l.label),
             )
           ? 100
@@ -169,8 +170,7 @@ const social = (v: string | undefined, domain: string) =>
   (v && /^@?[\w.-]+$/.test(v)
     ? 'https://' + domain + '/' + encodeURIComponent(v.replace(/^@/, ''))
     : undefined)
-export function contactLinks(c: Company) {
-  const mobile = phone(c.whatsapp)
+export function contactLinks(c: Company, overlay?: Overlay) {
   const number = phone(c.phone)
   const mail =
     c.email && /^[^\s@?&#]+@[^\s@?&#]+\.[^\s@?&#]+$/.test(c.email)
@@ -180,10 +180,7 @@ export function contactLinks(c: Company) {
     { label: 'Site', url: c.website },
     {
       label: 'WhatsApp',
-      url:
-        mobile && mobile.length >= 10
-          ? 'https://wa.me/' + (mobile.length <= 11 ? '55' : '') + mobile
-          : undefined,
+      url: whatsAppLink(overlay?.outreach?.whatsapp ?? c.whatsapp),
     },
     { label: 'E-mail', url: mail },
     {

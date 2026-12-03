@@ -15,7 +15,7 @@ import {
 import { Link } from 'react-router-dom'
 import { companyName, contactLinks } from '../services/business'
 import { key } from '../services/prospect-loader'
-import type { Company } from '../schemas/prospect'
+import type { Company, Overlay } from '../schemas/prospect'
 
 export const initials = (name: string) =>
   name
@@ -246,14 +246,16 @@ const contactIcons = {
 }
 export function ContactLinks({
   company,
+  overlay,
   compact = false,
 }: {
   company: Company
+  overlay?: Overlay
   compact?: boolean
 }) {
   return (
     <div className="actions quick-links">
-      {contactLinks(company).map(({ label, url }) => {
+      {contactLinks(company, overlay).map(({ label, url }) => {
         const Icon =
           contactIcons[label as keyof typeof contactIcons] ?? ExternalLink
         return (

@@ -7,7 +7,7 @@ import { useWorkspace } from '../stores/workspace'
 
 export function ExportButton({
   entries,
-  name = 'prospecthub-empresas',
+  name = 'prospead-empresas',
   label = 'Exportar',
 }: {
   entries: Entry[]

@@ -74,4 +74,6 @@ Um critério conhecido vale de 0 a 100 antes da ponderação. A gravidade usa o 
 
 ## Persistência e exportações
 
-A chave do LocalStorage é `prospecthub-workspace`. A versão atual do estado persistido e do contrato do backup é 1. Backups usam `{ "version": 1, "data": ... }`. A camada persistida vincula dados manuais ao identificador da empresa. As exportações de relatórios incluem campos comerciais, fontes e indicadores. A exportação JSON inclui complementos e originais; restaure dados locais exclusivamente pelo arquivo de backup.
+A chave do LocalStorage é `prospead-workspace`. Ao abrir a aplicação com dados da versão anterior, o prospead recorre à chave antiga `prospecthub-workspace` quando ainda não existe uma cópia na chave nova. A versão atual do estado persistido e do contrato do backup é 1. Backups usam `{ "version": 1, "data": ... }`. A camada persistida vincula dados manuais ao identificador da empresa. As exportações de relatórios incluem campos comerciais, fontes e indicadores. A exportação JSON inclui complementos e originais; restaure dados locais exclusivamente pelo arquivo de backup.
+
+Rascunhos, confirmações de WhatsApp, validações por problema e histórico de interações ficam no complemento persistido pelo ID canônico da empresa. Esses campos são opcionais no backup v1 e independem do schema das pesquisas.

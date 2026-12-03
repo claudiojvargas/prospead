@@ -17,6 +17,8 @@ import {
 } from '../schemas/prospect'
 import { safeUrl } from '../services/prospect-loader'
 import { useWorkspace } from '../stores/workspace'
+import { outreachIssues } from '../services/outreach'
+import { Badge } from './ui'
 
 export function ValidationForm({
   company,
@@ -30,6 +32,7 @@ export function ValidationForm({
   const [evidence, setEvidence] = useState('')
   const [message, setMessage] = useState('')
   const update = useWorkspace((s) => s.update)
+  const problems = outreachIssues(company, overlay)
   const save = (validation?: Validation) => {
     update(
       company,
@@ -80,6 +83,54 @@ export function ValidationForm({
           </label>
         ))}
       </div>
+      {problems.length > 0 && (
+        <details className="inset">
+          <summary>Validação por problema</summary>
+          <p>
+            Confirme problemas específicos da pesquisa para usá-los na abordagem
+            comercial.
+          </p>
+          <div className="stack">
+            {problems.map((item) => (
+              <label className="form-field" key={item.id}>
+                <span className="actions wrap">
+                  {item.label}
+                  {item.issue.description && ' · ' + item.issue.description}
+                  <Badge tone={item.verified ? 'green' : 'neutral'}>
+                    {item.verified ? 'Confirmado' : 'Sem confirmação'}
+                  </Badge>
+                </span>
+                <select
+                  value={
+                    overlay.issueReviews?.[item.id]?.confirmed === undefined
+                      ? 'checklist'
+                      : String(overlay.issueReviews[item.id].confirmed)
+                  }
+                  onChange={(event) => {
+                    const reviews = { ...overlay.issueReviews }
+                    if (event.target.value === 'checklist')
+                      delete reviews[item.id]
+                    else
+                      reviews[item.id] = {
+                        confirmed: event.target.value === 'true',
+                        at: new Date().toISOString(),
+                      }
+                    update(
+                      company,
+                      { issueReviews: reviews },
+                      'Validação de problema atualizada: ' + item.label,
+                    )
+                  }}
+                >
+                  <option value="checklist">Usar resultado do checklist</option>
+                  <option value="true">Confirmar problema</option>
+                  <option value="false">Problema não identificado</option>
+                </select>
+              </label>
+            ))}
+          </div>
+        </details>
+      )}
       <label className="form-field">
         <span>Observações da validação</span>
         <textarea

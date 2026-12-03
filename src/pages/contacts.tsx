@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { Link } from 'react-router-dom'
 import {
   Clipboard,
   ExternalLink,
@@ -28,6 +29,7 @@ import {
 } from '../services/business'
 import { key } from '../services/prospect-loader'
 import { useWorkspace } from '../stores/workspace'
+import { resolveVariables } from '../services/outreach'
 
 const buckets = [
   'Prontas para contato',
@@ -96,18 +98,14 @@ export default function Contacts() {
       }
     : {}
   const channels = chosen
-    ? contactLinks(chosen.company).filter(
+    ? contactLinks(chosen.company, chosen.overlay).filter(
         (l) => !['Site', 'Google Maps'].includes(l.label),
       )
     : []
   const href =
     channels.find((l) => l.label === channel)?.url ?? channels[0]?.url
   const raw = data.templates[template] ?? ''
-  const message = raw.replace(
-    /\{\{(\w+)\}\}/g,
-    (match, field: string) => vars[field] ?? match,
-  )
-  const unresolved = /\{\{\w+\}\}/.test(message)
+  const { text: message, unresolved } = resolveVariables(raw, vars)
   return (
     <div className="page-stack">
       <SectionHeader
@@ -167,18 +165,34 @@ export default function Contacts() {
                     </td>
                     <td>{dateLabel(overlay.followUp)}</td>
                     <td>
-                      <ContactLinks company={company} compact />
+                      <ContactLinks
+                        company={company}
+                        overlay={overlay}
+                        compact
+                      />
                     </td>
                     <td>
-                      <button
-                        className="button"
-                        onClick={() => {
-                          setSelected(company.id)
-                          setStatus('')
-                        }}
-                      >
-                        <MessageSquareText size={15} /> Preparar mensagem
-                      </button>
+                      <div className="actions">
+                        <Link
+                          className="button"
+                          to={
+                            '/empresas/' +
+                            encodeURIComponent(company.id) +
+                            '?aba=contato'
+                          }
+                        >
+                          <MessageSquareText size={15} /> Preparar mensagem
+                        </Link>
+                        <button
+                          className="button"
+                          onClick={() => {
+                            setSelected(company.id)
+                            setStatus('')
+                          }}
+                        >
+                          Modelos rápidos
+                        </button>
+                      </div>
                     </td>
                   </tr>
                 ))}
@@ -232,7 +246,7 @@ export default function Contacts() {
               <span>Prévia da mensagem</span>
               <textarea rows={4} readOnly value={message} />
             </label>
-            {unresolved && (
+            {unresolved.length > 0 && (
               <p className="muted">
                 Substitua as variáveis que ficaram sem dados antes de usar a
                 mensagem.
@@ -241,7 +255,7 @@ export default function Contacts() {
             <div className="actions wrap">
               <button
                 className="button primary"
-                disabled={!message.trim() || unresolved}
+                disabled={!message.trim() || unresolved.length > 0}
                 onClick={() =>
                   void copyText(message)
                     .then(() => setStatus('Mensagem copiada.'))

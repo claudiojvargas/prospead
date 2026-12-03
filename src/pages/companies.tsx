@@ -78,7 +78,7 @@ const labels: Record<string, string> = {
 const unique = (values: string[]) =>
   [...new Set(values)].sort((a, b) => a.localeCompare(b, 'pt-BR'))
 const contact = (e: Entry) =>
-  contactLinks(e.company).some((l) =>
+  contactLinks(e.company, e.overlay).some((l) =>
     [
       'Telefone',
       'E-mail',
@@ -265,7 +265,7 @@ export default function Companies() {
     if (column === 'Ações')
       return (
         <div className="actions">
-          <ContactLinks company={c} compact />
+          <ContactLinks company={c} overlay={o} compact />
           <IconButton
             label={o.favorite ? 'Remover favorito' : 'Marcar favorito'}
             onClick={() => update(c, { favorite: !o.favorite })}

@@ -1478,6 +1478,9 @@ tbody tr:hover {
   overflow: auto;
 }
 .tabs button {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
   background: transparent;
   border: 0;
   border-bottom: 2px solid transparent;
@@ -1982,5 +1985,92 @@ tbody tr:hover {
   *::after {
     animation-duration: 0.01ms !important;
     transition-duration: 0.01ms !important;
+  }
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+  gap: 14px;
+  align-items: start;
+}
+.contact-grid > .stack {
+  min-width: 0;
+}
+.contact-editor textarea {
+  min-height: 220px;
+  line-height: 1.6;
+}
+.contact-editor-status {
+  flex-wrap: wrap;
+}
+.contact-primary-actions {
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+  gap: 8px;
+}
+.contact-fields {
+  display: grid;
+  gap: 4px;
+  margin: 0;
+}
+.contact-fields > div {
+  display: grid;
+  grid-template-columns: minmax(80px, 0.7fr) minmax(0, 1.3fr);
+  gap: 8px;
+  align-items: center;
+  border-bottom: 1px solid var(--border);
+  min-height: 33px;
+}
+.contact-fields dt {
+  color: var(--muted);
+}
+.contact-fields dd {
+  margin: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 4px;
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.contact-fields dd > .icon-button {
+  flex: none;
+}
+.contact-fields dd > .inline-link {
+  min-width: 0;
+}
+.contact-summary-heading {
+  flex-wrap: wrap;
+}
+.contact-description {
+  overflow-wrap: anywhere;
+}
+.contact-interaction-header {
+  display: inline-flex;
+  vertical-align: middle;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  width: calc(100% - 20px);
+}
+.contact-interaction-header small {
+  display: block;
+  color: var(--muted);
+}
+.contact-interaction-body {
+  padding-top: 10px;
+}
+.contact-message {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.contact-action-fit {
+  justify-self: start;
+}
+@media (max-width: 900px) {
+  .contact-grid {
+    grid-template-columns: minmax(0, 1fr);
   }
 }

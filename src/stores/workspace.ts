@@ -19,6 +19,10 @@ import {
   stageOf,
   validationOf,
 } from '../services/business'
+import {
+  applyOutreach,
+  type OutreachAction,
+} from '../services/outreach-history'
 
 export function defaults(): Settings {
   return {
@@ -44,6 +48,7 @@ type Workspace = {
   data: Settings
   configure: (next: Partial<Settings>) => void
   update: (company: Company, next: Partial<Overlay>, note?: string) => void
+  updateOutreach: (company: Company, action: OutreachAction) => void
   bulkUpdate: (companies: Company[], next: Partial<Overlay>) => void
   exportBackup: () => { version: 1; data: Settings }
   restoreBackup: (backup: unknown) => void
@@ -87,6 +92,15 @@ function updateOverlay(
   return updated
 }
 
+function readWorkspace(storage: StateStorage, name: string) {
+  const stored = storage.getItem(name)
+  const fromCurrentOrLegacy = (value: string | null) =>
+    value ?? storage.getItem('prospecthub-workspace')
+  return typeof stored === 'string' || stored === null
+    ? fromCurrentOrLegacy(stored)
+    : Promise.resolve(stored).then(fromCurrentOrLegacy)
+}
+
 export function createWorkspace(storage: StateStorage = localStorage) {
   return create<Workspace>()(
     persist(
@@ -109,6 +123,27 @@ export function createWorkspace(storage: StateStorage = localStorage) {
               },
             },
           })),
+        updateOutreach: (company, action) =>
+          set((state) => {
+            const overlays = state.data.overlays
+            const previous = effectiveOverlay(company, overlays)
+            const change = applyOutreach(previous, action)
+            if (!change) return state
+            return {
+              data: {
+                ...state.data,
+                overlays: {
+                  ...overlays,
+                  [company.id]: updateOverlay(
+                    company,
+                    overlays,
+                    change.next,
+                    change.note,
+                  ),
+                },
+              },
+            }
+          }),
         bulkUpdate: (companies, next) =>
           set((state) => {
             const overlays = { ...state.data.overlays }
@@ -123,9 +158,13 @@ export function createWorkspace(storage: StateStorage = localStorage) {
         },
       }),
       {
-        name: 'prospecthub-workspace',
+        name: 'prospead-workspace',
         version: 1,
-        storage: createJSONStorage(() => storage),
+        storage: createJSONStorage(() => ({
+          getItem: (name) => readWorkspace(storage, name),
+          setItem: (name, value) => storage.setItem(name, value),
+          removeItem: (name) => storage.removeItem(name),
+        })),
         partialize: (state) => ({ data: state.data }),
         merge: (persisted, current) => {
           const candidate =

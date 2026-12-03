@@ -155,7 +155,7 @@ export default function SettingsPage() {
       <section className="panel">
         <PanelHeader
           title="Backup e restauração"
-          description="Exporte suas alterações locais ou importe um backup do ProspectHub."
+          description="Exporte suas alterações locais ou importe um backup do prospead."
         >
           <span className="metric-icon blue">
             <HardDrive size={18} />
@@ -171,7 +171,7 @@ export default function SettingsPage() {
               className="button primary"
               onClick={() => {
                 download(
-                  'prospecthub-backup-' + dateISO() + '.json',
+                  'prospead-backup-' + dateISO() + '.json',
                   serializeBackup(data),
                 )
                 setFeedback('Backup exportado.')
@@ -211,7 +211,7 @@ export default function SettingsPage() {
                 className="button"
                 onClick={() => {
                   download(
-                    'prospecthub-backup-' + dateISO() + '.json',
+                    'prospead-backup-' + dateISO() + '.json',
                     serializeBackup(data),
                   )
                 }}

@@ -53,12 +53,12 @@ const sections = [
 ]
 export function Brand() {
   return (
-    <Link to="/" aria-label="ProspectHub, visão geral" className="brand">
+    <Link to="/" aria-label="prospead, visão geral" className="brand">
       <span className="brand-icon">
         <AudioLines size={21} />
       </span>
       <span className="brand-name">
-        Prospect<span>Hub</span>
+        pro<span>spead</span>
         <small>INTELIGÊNCIA COMERCIAL</small>
       </span>
     </Link>
@@ -194,7 +194,7 @@ export function Layout({ children }: { children: ReactNode }) {
             to="/configuracoes"
             title="Workspace local"
           >
-            <span className="workspace-icon">PH</span>
+            <span className="workspace-icon">PS</span>
             <span>
               <strong>Meu workspace</strong>
               <small>

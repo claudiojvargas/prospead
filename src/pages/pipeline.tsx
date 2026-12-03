@@ -78,7 +78,7 @@ export default function Pipeline() {
             <List size={17} />
           </IconButton>
         </div>
-        <ExportButton entries={entries} name="prospecthub-pipeline" />
+        <ExportButton entries={entries} name="prospead-pipeline" />
       </SectionHeader>
       <div className="sr-only" role="status">
         {feedback}
